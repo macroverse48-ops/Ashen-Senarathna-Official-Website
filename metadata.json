@@ -1,0 +1,6 @@
+{
+  "name": "Ashen Senarathna – Official Personal Website",
+  "description": "Official personal website, music, videos, gallery, and Creator Workbook showcase of artist, musician, and digital creator Ashen Senarathna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
